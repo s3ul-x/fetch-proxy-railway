@@ -23,10 +23,15 @@ const DROP = new Set([
   "x-originating-ip",
   "x-remote-ip",
   "client-ip",
-  // يضيفها وسيط Railway
+  // يضيفها وسيط Railway (قبل الـ handler)
   "x-railway-edge",
   "x-railway-request-id",
   "x-request-start",
+  "x-forwarded-host",
+  "x-forwarded-proto",
+  "x-forwarded-port",
+  "x-forwarded-ssl",
+  "via",
 ]);
 
 // هيدرات رد يجب عدم تمريرها كما هي (Node يفكّ الضغط تلقائيًا).
