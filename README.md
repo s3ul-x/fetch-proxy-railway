@@ -1,2 +1,9 @@
 # fetch-proxy-railway
-Railway-side server for fetch-proxy (public, code only)
+
+سيرفر Node يعيد إرسال الطلبات عبر `/?url=<encoded>`.
+
+```
+npm start   # PORT من البيئة، افتراضيًا 8080
+```
+
+يحذف هيدرات هوية العميل قبل الخروج (انظر قائمة DROP في server.mjs).
